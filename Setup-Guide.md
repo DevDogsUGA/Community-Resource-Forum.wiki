@@ -1,0 +1,33 @@
+Follow this guide so that you can work on the Community Resource Forum project on your own computer.
+
+# VSCode (optional)
+You will need an IDE for writing code. A widely used and high-quality one is [Visual Studio Code](https://code.visualstudio.com/download), or VSCode, but you can use a different one if you prefer. If you choose VSCode, you will have several options for additional components during installation. For now, you only need to select the options related to this project's tech stack (e.g. Git, Node.js).
+
+# Fork repository
+In order to contribute to the project, you will need to create your own fork of it on GitHub. To do this, go to the [repository](https://github.com/DevDogs-UGA/Community-Resource-Forum) on GitHub and click fork. Make sure you **do not** select the "copy main branch only" option. This is important, as all development work will be done on the dev branch.
+
+# Git
+Git will allow you to contribute code to the project repository. You can find the correct Git installation for your operating system [here](https://git-scm.com/downloads). Once you have installed Git, you can clone your fork of the project repository from the command line using `git clone https://github.com/[your username]/Community-Resource-Forum.git` and checkout the dev branch using `git checkout dev`. Now, you can push changes from your computer to your fork on GitHub using `git add`, `git commit`, and `git push`.
+
+More information on commonly used Git commands can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), and more information about authenticating to GitHub can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github).
+
+# MySQL
+Our database for this project is [MySQL](https://dev.mysql.com/downloads/installer/). Once you install MySQL, you need to create a local database for the project code to access. To do this, open the MySQL Shell (you can do this by entering `mysqlsh` in the command line) and connect to your local MySQL instance by entering the command `\connect mysql://root:password@localhost:3306` where `password` is the root password you chose when installing MySQL. Then, enter the command `\sql create database devdogstest;`. Now, when you enter `\sql show databases;` in the MySQL Shell, you should see `devdogstest` in the list of databases.
+
+# Node.js
+We are using Next.js for the frontend and backend of our project, and Node.js is a requirement for Next.js. You can install Node.js [here](https://nodejs.org/en/download/).
+
+# pnpm
+Node.js comes with a built-in package manager called npm. However, we recommend you use pnpm instead. Both package managers function the same way, but pnpm has better performance. After you have installed Node.js, you can install pnpm from the command line with the command `npm install -g pnpm`.
+
+# Drizzle and other dependencies
+Once you've installed pnpm, you can install Drizzle and all other dependencies for our project from the command line. To do this, change directories into the root directory of the project repository (the name of the folder should be Community-Resource-Forum) and run `pnpm install`. This will install the project's dependencies, including Drizzle.
+
+# Google OAuth
+In order to sign in to the community resource forum website on your own computer for testing, you will need to set up a Google OAuth client. A guide on how to do this can be found [here](https://support.google.com/cloud/answer/15549257). When asked for an authorized redirect URI, put `http://localhost:3000/api/auth/callback/google`. Once you've created your OAuth client, save the client ID and secret, as you will need them in the next step.
+
+# Set up .env file
+In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first rename the .env.example file to .env, and then add values to the variables in the .env file. For `AUTH_SECRET`, put any string of random characters. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`.
+
+# That's it!
+Now that you've followed these steps, you can run the project on your computer. From the terminal, enter the command `pnpm run dev` in the root directory of the project repository. Then, enter the URL `localhost:3000` in your local browser, and you should see the homepage of the website.
