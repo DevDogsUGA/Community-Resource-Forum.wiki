@@ -30,4 +30,4 @@ In order to sign in to the community resource forum website on your own computer
 In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file called .env, and then add values to the variables in the .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
 
 # That's it!
-Now that you've followed these steps, you can run the project on your computer. From the terminal, enter the command `pnpm run dev` in the root directory of the project repository. Then, enter the URL `localhost:3000` in your local browser, and you should see the homepage of the website.
+Now that you've followed these steps, you can run the project on your computer. From the terminal, enter the command `pnpm dev` in the root directory of the project repository. Then, enter the URL `localhost:3000` in your local browser, and you should see the homepage of the website.
