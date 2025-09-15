@@ -18,7 +18,7 @@ Our database for this project is [MySQL](https://dev.mysql.com/downloads/install
 We are using Next.js for the frontend and backend of our project, and Node.js is a requirement for Next.js. You can install Node.js [here](https://nodejs.org/en/download/).
 
 # pnpm
-Node.js comes with a built-in package manager called npm. However, we recommend you use pnpm instead. Both package managers function the same way, but pnpm has better performance. After you have installed Node.js, you can install pnpm from the command line with the command `npm install -g pnpm`.
+Node.js comes with a built-in package manager called npm. However, we recommend you use pnpm instead. Both package managers function the same way, but pnpm has better performance. After you have installed Node.js, you can install pnpm from the command line using the [instructions for your device on their website](https://pnpm.io/installation).
 
 # Drizzle and other dependencies
 Once you've installed pnpm, you can install Drizzle and all other dependencies for our project from the command line. To do this, change directories into the root directory of the project repository (the name of the folder should be Community-Resource-Forum) and run `pnpm install`. This will install the project's dependencies, including Drizzle.
@@ -28,6 +28,9 @@ In order to sign in to the community resource forum website on your own computer
 
 # Set up .env file
 In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file called .env, and then add values to the variables in the .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
+
+# Push the Database Schema
+Push the database schema in the repository to your local database instance by running `pnpm db:migrate` in the terminal.
 
 # That's it!
 Now that you've followed these steps, you can run the project on your computer. From the terminal, enter the command `pnpm dev` in the root directory of the project repository. Then, enter the URL `localhost:3000` in your local browser, and you should see the homepage of the website.
