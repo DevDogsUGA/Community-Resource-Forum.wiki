@@ -7,7 +7,7 @@ Be **respectful** of others.
 **Collaboration** is an essential element of programming, so being a good programmer means you are able to work well with others. One simple philosophy we can all adopt to become an excellent programmer is to **Program with Empathy**: *think about how other programmers, program reviewer, your supervisor, and even yourself in the future will think about the code you just wrote.* Adopting this philosophy means that we will practice the following:
 
 1. **Write simple code** - *simplify, simplify, simplify!* While efficient code is great, take manageability of the code into consideration.
-2. **Write readable code** - use variable names meaningfully! No one except you know what `foo` does.
+2. **Write readable code** - use variable names meaningfully! No one except you knows what `foo` does.
 3. **Comment it** - if it’s necessary to have complex code, write some comments to help guide the reader to understand the code.
 4. **Document it** - whether it’s writing good message when you are **committing** a code change, writing a **document** for an **API**, or writing a **documentation comments** in the code, make sure that someone else can **EASILY** read and understand your code.
 
@@ -20,12 +20,13 @@ Be **respectful** of others.
 3. **Read** the issue’s **description** to understand the **complexity** and **scope** of the issue.
 4. **Assign** yourself to the issue and **get started working on it**!
 
-### Issues requiring code changes
+### Making a contribution
 
-1. **Fork** the repository!
-2. **Clone** the forked repository on your local computer.
-3. **Work** on implementing the tasks to the cloned repository.
-4. **Push** changes to the forked repository.
+1. **Sync** your fork on GitHub
+2. **Fetch** the most recent version to your local computer with `git fetch`
+3. **Pull** the latest changes with `git pull`
+4. **Implement** changes in your local repository
+5. **Push** your changes to your fork on GitHub using `git add`, `git commit`, and `git push`
 
 ### Submitting your contribution (without code changes)
 
