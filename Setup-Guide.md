@@ -4,7 +4,7 @@ Follow this guide so that you can work on the Community Resource Forum project o
 You will need an IDE for writing code. A widely used and high-quality one is [Visual Studio Code](https://code.visualstudio.com/download), or VSCode, but you can use a different one if you prefer. If you choose VSCode, you will have several options for additional components during installation. For now, you only need to select the options related to this project's tech stack (e.g. Git, Node.js).
 
 # Fork repository
-In order to contribute to the project, you will need to create your own fork of it on GitHub. To do this, go to the [repository](https://github.com/DevDogs-UGA/Community-Resource-Forum) on GitHub and click fork. **Do not** select the "copy main branch only" option.
+In order to contribute to the project, you will need to create your own fork of it on GitHub. To do this, go to the [repository](https://github.com/DevDogs-UGA/Community-Resource-Forum) on GitHub and click fork. **Do not** select the "copy main branch only" option—development will be done on feature branches rather than main, so you want to copy the feature branches as well.
 
 # Git
 Git will allow you to contribute code to the project repository. You can find the correct Git installation for your operating system [here](https://git-scm.com/downloads). Once you have installed Git, you can clone your fork of the project repository from the command line using `git clone https://github.com/[your username]/Community-Resource-Forum.git` and checkout the dev branch using `git checkout dev`. Now, you can push changes from your computer to your fork on GitHub using `git add`, `git commit`, and `git push`.
