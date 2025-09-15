@@ -1,6 +1,9 @@
+# Diagram
 The following diagram shows the layout of our database.
 
 <img width="969" height="1131" alt="database-diagram-3" src="https://github.com/user-attachments/assets/944ab4e1-0424-4bcd-8b24-3cd733ff4d30" />
+
+# Table Descriptions
 
 **event** 
  - Things happening on campus
