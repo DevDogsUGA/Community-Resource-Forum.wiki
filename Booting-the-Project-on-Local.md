@@ -22,6 +22,12 @@ You will need to use **2 terminal windows** to run the project locally:
 
 If this is your first time running it, wait for the db to download and for the terminal to output 'Ready in 4.7s' or something similar. This is a script made by us to run the docker (container) commands
 
+#### When you are Finished
+
+- Type `CRTL+C`
+
+- Run `docker compose down`
+
 
 ### Terminal Window 2
 
