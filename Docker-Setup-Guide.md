@@ -39,9 +39,50 @@ More information on commonly used Git commands can be found [here](https://educa
 In order to sign in to the community resource forum website on your own computer for testing, you will need to set up a Google OAuth client. A guide on how to do this can be found [here](https://support.google.com/cloud/answer/15549257). When asked for an authorized redirect URI, put `http://localhost:3000/api/auth/callback/google`. Once you've created your OAuth client, save the client ID and secret, as you will need them in the next step.
 
 
+Step 1: Create a project. This can just be called DevDogs, however the name does not matter.
+
+<img width="1276" height="760" alt="Screenshot 2025-09-22 at 3 52 36 PM" src="https://github.com/user-attachments/assets/1489b6e3-e94a-4d14-8959-43a247fb9cf6" />
+
+Step 2: Use the search bar to navigate to Google Auth Platform
+
+<img width="651" height="610" alt="image" src="https://github.com/user-attachments/assets/f99f4848-9cf0-4455-a08b-04e6758335ab" />
+
+Step 3: Navigate to Clients and click get started
+
+
+<img width="1291" height="639" alt="Screenshot 2025-09-22 at 4 04 33 PM" src="https://github.com/user-attachments/assets/9bd6075f-3efc-430d-aed2-e42b89ac6134" />
+
+Step 4: Insert DevDogs as AppName and put your personal email into user support email and contact email. Select External Audience and create!
+
+
+
+Step 5: Create a Client
+
+<img width="1274" height="363" alt="Screenshot 2025-09-22 at 4 10 55 PM" src="https://github.com/user-attachments/assets/00636f71-4fa2-4056-b3c2-1c580f284d66" />
+
+Step 6: Select Web Application, Insert Name as DevDogs (doesn't matter), and put `http://localhost:3000/api/auth/callback/google` into the redirect url. 
+
+<img width="372" height="598" alt="image" src="https://github.com/user-attachments/assets/f131487b-649a-49d0-a643-f840086d55be" />
+
+
+Step 7: 
+
+Create and save your Client Id and Client Secret. This information will be useful to fill out the .env file later! 
+
+
+
+
 
 # Set up .env file
 In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the `.env.example` file called `.env`, and then add values to the variables in the `.env` file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID (saved from the Google OAuth setup). For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
+
+
+# Node.js
+We are using Next.js for the frontend and backend of our project, and Node.js is a requirement for Next.js. You can install Node.js [here](https://nodejs.org/en/download/).
+
+This can also be installed with 'brew install node' if you prefer.
+
+
 
 # Install and Open Docker
 
