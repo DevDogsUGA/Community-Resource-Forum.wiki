@@ -84,7 +84,8 @@ Create and save your Client Id and Client Secret. This information will be usefu
 
 
 # Set up .env file
-In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file and rename the copied file .env, and then add values to the variables in this .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password. `.env` should **NOT** be committed in your git history, and should be default ignored regardless (DO NOT COMMIT YOUR SECRET AND CLIENT IDs TO GITHUB FOR SECURITY!!)
+In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file and rename the copied file .env, and then add values to the variables in this .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `MYSQL_PASSWORD` you can keep it as "password". This will just be on your local machine. For `MYSQL_DATABASE` keep it as "devdogs". Finally for port `MYSQL_PORT=""` you can put whatever free port you have available (eg. 3006). 
+
 
 # Push the Database Schema
 Push the database schema in the repository to your local database instance by running `pnpm db:migrate` in the terminal.
