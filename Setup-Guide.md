@@ -34,10 +34,6 @@ If you only have main on your forked repository (cloud), then please run the fol
 
 More information on commonly used Git commands can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), and more information about authenticating to GitHub can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github).
 
-
-# MySQL
-Our database for this project will be using MySQL, downloadable [here](https://dev.mysql.com/downloads/installer/).
-
 # Node.js
 We are using Next.js for the frontend and backend of our project, and Node.js is a requirement for Next.js. You can install Node.js [here](https://nodejs.org/en/download/).
 
