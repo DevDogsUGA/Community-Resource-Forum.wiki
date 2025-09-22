@@ -68,13 +68,10 @@ If you prefer to set up WSL 2 manually or miss that you can install it with `wsl
 
 ## Run with Docker
 
-Once your `.env` file is set up and Docker Desktop is running, you can start the app using the repository's Docker Compose file. The project's docker-compose is located in the sibling repo `../Kade-Community-Resource-Forum` — point Compose at that file using `-f` or change to that directory first.
+Once your `.env` file is set up and Docker Desktop is running, you can start the app using the repository's Docker Compose file. 
 
- Preferred (from the sibling repo):
  
  ```bash
- # change into the sibling repo that contains the compose file
- cd ../Kade-Community-Resource-Forum
  
  # run the app (rebuild images and start)
  docker compose up -d --build
@@ -83,7 +80,7 @@ Once your `.env` file is set up and Docker Desktop is running, you can start the
  docker compose up -d
  
  # follow logs
- docker compose logs -f
+ docker compose logs 
  
  # stop and remove
  docker compose down
