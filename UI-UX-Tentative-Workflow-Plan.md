@@ -1,6 +1,6 @@
 # UI/UX Tentative Workflow/Plan
 
-[Figma File](https://www.figma.com/design/oNnWxKhgFiG9BiIMNK6wFB/UX-DevDogs-25-26--Community-Forum?node-id=0-1&p=f&t=AcVK9iyZWoqjyVZh-0)
+### [Figma File](https://www.figma.com/design/oNnWxKhgFiG9BiIMNK6wFB/UX-DevDogs-25-26--Community-Forum?node-id=0-1&p=f&t=AcVK9iyZWoqjyVZh-0)
 
 ### **Phase 1:**
 **New Style Guide:** This project will use a different style guide from the DevDogs branding and will have its own brand identity. The style guide includes things like what typefaces to use, colors, font weights & sizing, and tone. Each basic team will implement these choices in their own feature. and the UX team will be there for consulting/recommendations, but each feature team has the last call. 
