@@ -68,7 +68,8 @@ If you prefer to set up WSL 2 manually or miss that you can install it with `wsl
 
 ## Run 
 
- 
+ In terminal 1 run 
+
 `pnpm run dev`
 
 After using the above command wait until the output looks like this:
@@ -78,6 +79,8 @@ dev:next:    - Local:        http://localhost:3000
 dev:next:    - Network:      http://172.20.122.26:3000
 dev:next:    - Environments: .env
 dev:next: 
+dev:next:  ✓ Starting...
+dev:next:  ✓ Ready in 975ms
 ```
 Once that is done open another terminal and run 
 
