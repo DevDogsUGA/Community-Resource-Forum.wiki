@@ -62,9 +62,6 @@ Now that you've followed these steps, you can run the project on your computer. 
 
 ## Alternative With Docker:
 
-# Set up .env file
-In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file called .env, and then add values to the variables in the .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
-
 # Install and Open Docker
 
 Docker makes it easy to run services (like MySQL) in a containerized environment. 
