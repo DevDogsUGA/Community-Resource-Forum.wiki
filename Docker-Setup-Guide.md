@@ -5,12 +5,29 @@ You will need an IDE for writing code. A widely used and high-quality one is [Vi
 # Fork repository
 In order to contribute to the project, you will need to create your own fork of it on GitHub. To do this, go to the [repository](https://github.com/DevDogs-UGA/Community-Resource-Forum) on GitHub and click fork. **Do not** select the "copy main branch only" option—development will be done on feature branches rather than main, so you want to copy the feature branches as well.
 
+<img width="1097" height="724" alt="image" src="https://github.com/user-attachments/assets/94ac6c77-56fe-414e-a5a7-525e27dc715b" />
+<img width="509" height="311" alt="image" src="https://github.com/user-attachments/assets/fe4a0924-9b19-4dde-9ef4-b2ef7b670526" />
+
 
 # Git
 
-Git will allow you to contribute code to the project repository. You can find the correct Git installation for your operating system [here](https://git-scm.com/downloads). Once you have installed Git, you can clone your fork of the project repository from the command line using `git clone https://github.com/[your username]/Community-Resource-Forum.git` and checkout the dev branch using `git checkout dev`. Now, you can push changes from your computer to your fork on GitHub using `git add`, `git commit`, and `git push`.
+Git will allow you to contribute code to the project repository. You can find the correct Git installation for your operating system [here](https://git-scm.com/downloads). Once you have installed Git and cd into your preferred file directory, you can clone your fork of the project repository from the command line (Command Prompt on Windows) using `git clone https://github.com/[your username]/Community-Resource-Forum.git`. Then cd into the Community-Resource-Forum folder and 'checkout' to your dev branch using `git checkout dev`. Now, you can move changes from your computer (local files) to your fork (cloud) on GitHub using `git add`, `git commit`, and `git push` in your terminal (or GitHub Desktop if you prefer a GUI). Pictures below:
+
+<img width="1073" height="664" alt="image" src="https://github.com/user-attachments/assets/f81b1001-a87f-4290-a095-76a4a1388601" />
+<img width="1075" height="662" alt="image" src="https://github.com/user-attachments/assets/b26d4347-fa86-4dda-8692-4dde2d128cd4" />
+<img width="1209" height="655" alt="image" src="https://github.com/user-attachments/assets/548383b4-93e9-452c-a887-c3d5e0357c3b" />
+
 
 If you are using a MacOs I would recommend installing homebrew with this command `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`. Once it is installed you can run `brew install git`. 
+
+## Adding additional branches from original repo
+If you only have main on your forked repository (cloud), then please run the following commands to add the upstream feature branches:
+`git remote add upstream https://github.com/DevDogs-UGA/Community-Resource-Forum.git`
+`git fetch upstream [FEATURE_BRANCH_NAME]` (e.g., search, event-calendar)
+`git checkout -b [YOUR_NEW_BRANCH_NAME] upstream/[FEATURE_BRANCH_NAME]`
+
+<img width="1234" height="650" alt="image" src="https://github.com/user-attachments/assets/0eea54bf-50b9-48e0-985c-79d7c4dddbbe" />
+
 
 More information on commonly used Git commands can be found [here](https://education.github.com/git-cheat-sheet-education.pdf), and more information about authenticating to GitHub can be found [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github).
 
@@ -21,7 +38,7 @@ In order to sign in to the community resource forum website on your own computer
 
 
 # Set up .env file
-In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file called .env, and then add values to the variables in the .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
+In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the `.env.example` file called `.env`, and then add values to the variables in the `.env` file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID (saved from the Google OAuth setup). For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
 
 # Install and Open Docker
 
