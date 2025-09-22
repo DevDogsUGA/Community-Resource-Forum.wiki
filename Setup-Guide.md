@@ -138,19 +138,11 @@ Now `docker` commands work from Windows using the new WSL 2 engine and you can r
 
 
 
-## Run with Docker
+## Run
 
-Once your .env file is set up and DockerDesktop is running, you can start a container with the following command.
+Visit [Booting the Project on Local](https://github.com/DevDogs-UGA/Community-Resource-Forum/wiki/Booting-the-Project-on-Local)
 
-`Docker Compose Build -d`
 
-Then create the images with 
-
-`Docker Compose up`
-
-Now you should be able to access the app at `http://localhost:3000` in your web browser.
-
-Once you're done woring, you can stop the images with `Docker Compose down`
 
 
 
