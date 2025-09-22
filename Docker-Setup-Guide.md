@@ -74,7 +74,7 @@ Create and save your Client Id and Client Secret. This information will be usefu
 
 
 # Set up .env file
-In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the `.env.example` file called `.env`, and then add values to the variables in the `.env` file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID (saved from the Google OAuth setup). For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`, where `password` is your MySQL root password.
+In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the `.env.example` file called `.env`, and then add values to the variables in the `.env` file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID (saved from the Google OAuth setup). For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `DATABASE_URL`, put `mysql://root:password@localhost:3306/devdogstest`.
 
 
 # Node.js
