@@ -66,25 +66,22 @@ If you prefer to set up WSL 2 manually or miss that you can install it with `wsl
 
 
 
-## Run with Docker
+## Run 
 
-Once your `.env` file is set up and Docker Desktop is running, you can start the app using the repository's Docker Compose file. 
-
- 
- ```bash
- 
- # run the app (rebuild images and start)
- docker compose up -d --build
- 
- # start without rebuilding
- docker compose up -d
- 
- # follow logs
- docker compose logs 
- 
- # stop and remove
- docker compose down
  ```
+
+pnpm run dev
+# After using the above command wait until the output looks like this:
+
+dev:next:    ▲ Next.js 15.5.3 (Turbopack)
+dev:next:    - Local:        http://localhost:3000
+dev:next:    - Network:      http://172.20.122.26:3000
+dev:next:    - Environments: .env
+dev:next: 
+
+# Once that is done Open another terminal and run 
+
+pnpm dev
 
 After the services are running you should be able to access the app at http://localhost:3000 (if the web service is exposed on that port by the compose file). If it doesn't appear, check the compose file's port mappings and the container logs.
 
