@@ -68,7 +68,7 @@ You will need an IDE for writing code. A widely used and high-quality one is [Vi
 In order to contribute to the project, you will need to create your own fork of it on GitHub. To do this, go to the [repository](https://github.com/DevDogs-UGA/Community-Resource-Forum) on GitHub and click fork. **Do not** select the "copy main branch only" option—development will be done on feature branches rather than main, so you want to copy the feature branches as well.
 
 
-# Git
+# Git & GitHub
 
 Git will allow you to contribute code to the project repository. You can find the correct Git installation for your operating system [here](https://git-scm.com/downloads). Once you have installed Git, you can clone your fork of the project repository from the command line using `git clone https://github.com/[your username]/Community-Resource-Forum.git` and checkout the dev branch using `git checkout dev`. Now, you can push changes from your computer to your fork on GitHub using `git add`, `git commit`, and `git push`.
 
@@ -99,9 +99,13 @@ Docker makes it easy to run services (like MySQL) in a containerized environment
 ### Windows Only
 - Windows requires WSL 2 backend for best compatibility. During Docker Desktop installation you can enable the WSL 2 feature and install a Linux kernel update. 
 
-If you prefer to set up WSL 2 manually or miss that you can install it with `wsl --install' Then restart your machine.
+If you prefer to set up WSL 2 manually or miss that you can install it with `wsl --install' in the terminal. Then restart your machine. You can check if you already have wsl (Windows Subsystem for Linux) with `wsl --version` in Command Prompt (or preferred terminal environment).
 
-- After installing Docker Desktop, ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
+- After installing Docker Desktop with the instructions [here](https://docs.docker.com/desktop/setup/install/windows-install/), ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
+
+Pictures below:
+
+
 
 
 
