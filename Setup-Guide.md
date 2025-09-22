@@ -105,6 +105,11 @@ If you prefer to set up WSL 2 manually or miss that you can install it with `wsl
 
 Pictures below:
 
+After running Docker Desktop Installer.exe (it takes a bit):
+
+<img width="529" height="369" alt="image" src="https://github.com/user-attachments/assets/8503dd34-8914-43c8-b963-53eac8cdd800" />
+
+<img width="529" height="371" alt="image" src="https://github.com/user-attachments/assets/e2bb47fd-f55a-4d04-b17d-707ca0b01838" />
 
 
 
