@@ -68,20 +68,20 @@ If you prefer to set up WSL 2 manually or miss that you can install it with `wsl
 
 ## Run 
 
- ```
+ 
+`pnpm run dev`
 
-pnpm run dev
-# After using the above command wait until the output looks like this:
-
+After using the above command wait until the output looks like this:
+```
 dev:next:    ▲ Next.js 15.5.3 (Turbopack)
 dev:next:    - Local:        http://localhost:3000
 dev:next:    - Network:      http://172.20.122.26:3000
 dev:next:    - Environments: .env
 dev:next: 
+```
+Once that is done open another terminal and run 
 
-# Once that is done Open another terminal and run 
-
-pnpm dev
+`pnpm dev`
 
 After the services are running you should be able to access the app at http://localhost:3000 (if the web service is exposed on that port by the compose file). If it doesn't appear, check the compose file's port mappings and the container logs.
 
