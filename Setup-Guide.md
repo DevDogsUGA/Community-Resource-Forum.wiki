@@ -36,7 +36,7 @@ More information on commonly used Git commands can be found [here](https://educa
 
 
 # MySQL
-Our database for this project is [MySQL](https://dev.mysql.com/downloads/installer/). Once you install MySQL, you need to create a local database for the project code to access. To do this, open the MySQL Shell (you can do this by entering `mysqlsh` in the command line) and connect to your local MySQL instance by entering the command `\connect mysql://root:password@localhost:3306`, where `password` is the root password you chose when installing MySQL. Then, enter the command `\sql create database devdogstest;`. Now, when you enter `\sql show databases;` in the MySQL Shell, you should see `devdogstest` in the list of databases.
+Our database for this project will be using MySQL, downloadable [here](https://dev.mysql.com/downloads/installer/).
 
 # Node.js
 We are using Next.js for the frontend and backend of our project, and Node.js is a requirement for Next.js. You can install Node.js [here](https://nodejs.org/en/download/).
@@ -45,7 +45,7 @@ We are using Next.js for the frontend and backend of our project, and Node.js is
 Node.js comes with a built-in package manager called npm. However, we recommend you use pnpm instead. Both package managers function the same way, but pnpm has better performance. After you have installed Node.js, you can install pnpm from the command line using the [instructions for your device on their website](https://pnpm.io/installation).
 
 # Drizzle and other dependencies
-Once you've installed pnpm, you can install Drizzle and all other dependencies for our project from the command line. To do this, change directories into the root directory of the project repository (the name of the folder should be Community-Resource-Forum) and run `pnpm install`. This will install the project's dependencies, including Drizzle.
+Once you've installed pnpm, you can install Drizzle and all other dependencies for our project from the command line (terminal). To do this, change directories into the root directory of the project repository (the name of the folder should be Community-Resource-Forum) and run `pnpm install`. This will install the project's dependencies, including Drizzle.
 
 # Google OAuth
 In order to sign in to the community resource forum website on your own computer for testing, you will need to set up a Google OAuth client. A guide on how to do this can be found [here](https://support.google.com/cloud/answer/15549257). When asked for an authorized redirect URI, put `http://localhost:3000/api/auth/callback/google`. Once you've created your OAuth client, save the client ID and secret, as you will need them in the next step.
@@ -87,16 +87,7 @@ Create and save your Client Id and Client Secret. This information will be usefu
 In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file and rename the copied file .env, and then add values to the variables in this .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `MYSQL_PASSWORD` you can keep it as "password". This will just be on your local machine. For `MYSQL_DATABASE` keep it as "devdogs". Finally for port `MYSQL_PORT=""` you can put whatever free port you have available (eg. 3006). 
 
 
-# Push the Database Schema
-Push the database schema in the repository to your local database instance by running `pnpm db:migrate` in the terminal.
-
-# That's it!
-Now that you've followed these steps, you can run the project on your computer. From the terminal, enter the command `pnpm dev` in the root directory of the project repository. Then, enter the URL `localhost:3000` in your local browser, and you should see the homepage of the website.
-
-
-## Alternative With Docker:
-
-# Install and Open Docker
+# Install Docker
 
 Docker makes it easy to run services (like MySQL) in a containerized environment. 
 
@@ -110,9 +101,11 @@ Docker makes it easy to run services (like MySQL) in a containerized environment
 ### Windows Only
 - Windows requires WSL 2 backend for best compatibility. During Docker Desktop installation you can enable the WSL 2 feature and install a Linux kernel update. 
 
-If you prefer to set up WSL 2 manually or miss that you can install it with `wsl --install' in the terminal. Then restart your machine. You can check if you already have wsl (Windows Subsystem for Linux) with `wsl --version` in Command Prompt (or preferred terminal environment).
+- To check if you have wsl (Windows Subsystem for Linux), run `wsl --version` in Command Prompt (or preferred terminal environment)
 
-- After installing Docker Desktop with the instructions [here](https://docs.docker.com/desktop/features/wsl/), ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
+- If you do not have wsl, you can install it with `wsl --install` in the terminal. Then restart your machine. 
+
+Install Docker Desktop with the instructions [here](https://docs.docker.com/desktop/features/wsl/) (pictures below. Then ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
 
 Pictures below for Windows:
 
@@ -136,17 +129,13 @@ Now `docker` commands work from Windows using the new WSL 2 engine and you can r
 
 
 
+# That's it!
+Now that you've followed these steps, you have all of the set up to run the project locally. Check the Run section below.
 
 
 ## Run
 
 Visit [Booting the Project on Local](https://github.com/DevDogs-UGA/Community-Resource-Forum/wiki/Booting-the-Project-on-Local)
-
-
-
-
-
-
 
 
 ## Notes and troubleshooting
