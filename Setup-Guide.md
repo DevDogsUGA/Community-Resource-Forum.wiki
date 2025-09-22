@@ -101,9 +101,9 @@ Docker makes it easy to run services (like MySQL) in a containerized environment
 
 If you prefer to set up WSL 2 manually or miss that you can install it with `wsl --install' in the terminal. Then restart your machine. You can check if you already have wsl (Windows Subsystem for Linux) with `wsl --version` in Command Prompt (or preferred terminal environment).
 
-- After installing Docker Desktop with the instructions [here](https://docs.docker.com/desktop/setup/install/windows-install/), ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
+- After installing Docker Desktop with the instructions [here](https://docs.docker.com/desktop/features/wsl/), ensure WSL 2 is enabled and Docker is configured to use the WSL 2 backend (Docker Desktop settings > General / Resources)
 
-Pictures below:
+Pictures below for Windows:
 
 After running Docker Desktop Installer.exe (it takes a bit):
 
@@ -111,7 +111,17 @@ After running Docker Desktop Installer.exe (it takes a bit):
 
 <img width="529" height="371" alt="image" src="https://github.com/user-attachments/assets/e2bb47fd-f55a-4d04-b17d-707ca0b01838" />
 
+After restart, open Docker Desktop, and create an account and/or login. Then click the settings icon:
 
+<img width="944" height="503" alt="image" src="https://github.com/user-attachments/assets/b4916ecf-8c25-4d6a-abeb-7201394d96f7" />
+
+Scroll down to the below option and confirm that WSL 2 base engine is checked (if your system supports it, it will be default applied)
+
+If it's not checked, click it and hit "Apply":
+
+<img width="933" height="510" alt="image" src="https://github.com/user-attachments/assets/772de23d-5c27-4eb5-8cb3-486393146ba3" />
+
+Now `docker` commands work from Windows using the new WSL 2 engine and you can run Docker.
 
 
 
