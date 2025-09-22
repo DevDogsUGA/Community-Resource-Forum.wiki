@@ -22,8 +22,11 @@ If you are using a MacOs I would recommend installing homebrew with this command
 
 ## Adding additional branches from original repo
 If you only have main on your forked repository (cloud), then please run the following commands to add the upstream feature branches:
+
 `git remote add upstream https://github.com/DevDogs-UGA/Community-Resource-Forum.git`
+
 `git fetch upstream [FEATURE_BRANCH_NAME]` (e.g., search, event-calendar)
+
 `git checkout -b [YOUR_NEW_BRANCH_NAME] upstream/[FEATURE_BRANCH_NAME]`
 
 <img width="1234" height="650" alt="image" src="https://github.com/user-attachments/assets/0eea54bf-50b9-48e0-985c-79d7c4dddbbe" />
