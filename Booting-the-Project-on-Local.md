@@ -22,11 +22,6 @@ You will need to use **2 terminal windows** to run the project locally:
 
 If this is your first time running it, wait for the db to download and for the terminal to output 'Ready in 4.7s' or something similar. This is a script made by us to run the docker (container) commands
 
-#### When you are Finished
-
-- Type `CRTL+C`
-
-- Run `docker compose down`
 
 
 ### Terminal Window 2
@@ -34,6 +29,14 @@ If this is your first time running it, wait for the db to download and for the t
 `pnpm db:migrate`
 
 This will finish with 'migrations applied successfully!'. This is a script created by us to run all of the schema setup with Drizzle for our MySQL local db to run.
+
+#### When you are Finished and want to close the image
+
+- Go to Terminal Window 1
+
+- Type `CRTL+C`
+
+- Run `docker compose down`
 
 ## Picture References
 
