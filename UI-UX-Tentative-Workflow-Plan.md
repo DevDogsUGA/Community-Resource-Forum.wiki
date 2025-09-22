@@ -1,7 +1,7 @@
 # UI/UX Tentative Workflow/Plan
 
 ### **Phase 1:**
-**New Style Guide:** This project will use a different style guide from the DevDogs branding and will have its own brand identity. The style guide includes things like what typefaces to use, colors, font weights & sizing, and tone. Each basic team will implement these choices in their own feature. and the UX team will be there for consulting/recommendations, but each feature team has the last call. The is expected to be delivered next week Friday.
+**New Style Guide:** This project will use a different style guide from the DevDogs branding and will have its own brand identity. The style guide includes things like what typefaces to use, colors, font weights & sizing, and tone. Each basic team will implement these choices in their own feature. and the UX team will be there for consulting/recommendations, but each feature team has the last call. 
 
 **Basic wireframes & recommendations:** This includes recommended layouts, functions, and user flows (a walkthrough of how the user interacts with the product). Each feature team will have the ability to add or remove the functions, and rearrange layouts as they see fit. Again the UX will just be guiding the conversation, and won’t design what the final product looks like.
 
