@@ -58,11 +58,11 @@ Let's try a different approach. We create two tables, one for `User` and one for
 
 Now, if a user wants to update their email address, we only have to update it in one spot!
 
-In this example, the `id` column on both tables is referred to as the ==primary key==. The `user_id` column on the `posts` table is referred to as a ==foreign key==, as it is a reference to the primary key of a different table. In general, we refer to the *relationship* between posts and users as ==many-to-one== (i.e., there are *many* posts for every *one* user). 
+In this example, the `id` column on both tables is referred to as the **primary key**. The `user_id` column on the `posts` table is referred to as a **foreign key**, as it is a reference to the primary key of a different table. In general, we refer to the *relationship* between posts and users as **many-to-one** (i.e., there are *many* posts for every *one* user). 
 
-SQL is a programming language for creating these tables, columns, and rows, and querying data within them. If we query one table but want to retrieve data from a row in a table referenced by a foreign key, we will use SQL to perform a ==join==. However, in many applications, writing raw SQL code doesn't provide a good developer experience. Instead, most modern programming languages provide several Object-Relational Mapping (ORM) libraries.
+SQL is a programming language for creating these tables, columns, and rows, and querying data within them. If we query one table but want to retrieve data from a row in a table referenced by a foreign key, we will use SQL to perform a **join**. However, in many applications, writing raw SQL code doesn't provide a good developer experience. Instead, most modern programming languages provide several Object-Relational Mapping (ORM) libraries.
 
-Most ORMs allow us to define ==schemas== (i.e., tables and their columns) and write queries in our programming language of choice, then receive an object in return where the type is known to the programming language. In the example we started, the ORM would take our `User` and `Post` class definitions, then create the `users` and `posts` tables for us, possibly even handling the foreign-key relation automatically!
+Most ORMs allow us to define **schemas** (i.e., tables and their columns) and write queries in our programming language of choice, then receive an object in return where the type is known to the programming language. In the example we started, the ORM would take our `User` and `Post` class definitions, then create the `users` and `posts` tables for us, possibly even handling the foreign-key relation automatically!
 
 ## Drizzle ORM
 
@@ -99,4 +99,51 @@ There's a lot to dissect here!
    - `createdAt` is a `timestamp`, which defaults to the time that the row is entered in the database. This will never be `null`.
    - `updatedAt` is also a `timestamp`, which is `null` by default, but when the row is updated, this field will be updated to the current time.
 - The final argument is a function returning an array. The `t` variable contains a reference to the columns in the table already.
-   - The call to `index("author_idx").on(t.authorId)` creates an ==index== on the `authorId` field. By creating this index, we are telling MySQL to prepare for us to frequently query posts based on the id of their author.
+   - The call to `index("author_idx").on(t.authorId)` creates an **index** on the `authorId` field. By creating this index, we are telling MySQL to prepare for us to frequently query posts based on the id of their author.
+
+So how can we query posts using Drizzle? Let's look at an example. Here, `posts`, `profiles`, and `events` are all defined tables.
+
+```ts
+const result = await db
+  .select()
+  .from(posts)
+  .innerJoin(profiles, eq(posts.authorId, profiles.id))
+  .leftJoin(events, eq(posts.eventId, events.id))
+```
+
+This directly mirrors how you might write this query using SQL:
+
+```sql
+SELECT * FROM "post"
+    INNER JOIN "profile" ON "post"."authorId" = "profile"."id"
+    LEFT JOIN "event" ON "post"."eventId" = "event"."id"
+```
+
+Both of these queries also fetch the profile data associated with the `authorId` referencing `id` in the `profile` table and the event data associated with the `eventId` referencing `id` in the `event` table.
+
+If you're already comfortable writing SQL, feel free to use Drizzle's SQL-like syntax for querying data. But there's another way. 
+
+Instead, let's tell Drizzle exactly how we want our tables to be related:
+
+```ts
+export const postsRelations = relations(posts, ({ one, many }) => ({
+  author: one(profiles, {
+    fields: [posts.authorId],
+    references: [profiles.id],
+  }),
+  event: one(events, {
+    fields: [posts.eventId],
+    references: [events.id],
+  }),
+}));
+```
+
+Here, we're telling Drizzle that each post is related to one profile and one event, with `posts.authorId` referencing `profiles.id` and `posts.eventId` referencing `events.id`. Now, we can use Drizzle's "soft relation" syntax to query our data:
+
+```ts
+const result = await db.query.posts.findMany({
+  with: { author: true, event: true },
+});
+```
+
+Here, the `with` key allows us to tell Drizzle which relations we want it to automatically join into our result for us: no SQL required!
