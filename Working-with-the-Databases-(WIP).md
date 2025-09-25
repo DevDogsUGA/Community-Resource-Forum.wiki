@@ -1,10 +1,8 @@
-# Database
-
 This project uses two databases: MySQL and Amazon S3. MySQL is used for storing structured user data (e.g., names, emails, posts, etc.). S3 is used for storing unstructured binary data (e.g., images, file attachments, etc.). While developing, you will connect to MySQL and S3-compatible instances, running in Docker containers on your local machine; the configuration for these containers can be found in `docker-compose.yml`.
 
-## MySQL
+# MySQL
 
-### Fundamentals
+## Fundamentals
 
 MySQL is a relational database. Relational databases store data in a structured format, organized into tables with rows and columns (like a spreadsheet). Sometimes, its helpful to think about a relational database in term of objects.
 
@@ -66,7 +64,7 @@ SQL is a programming language for creating these tables, columns, and rows, and 
 
 Most ORMs allow us to define ==schemas== (i.e., tables and their columns) and write queries in our programming language of choice, then receive an object in return where the type is known to the programming language. In the example we started, the ORM would take our `User` and `Post` class definitions, then create the `users` and `posts` tables for us, possibly even handling the foreign-key relation automatically!
 
-### Drizzle ORM
+## Drizzle ORM
 
 > [!IMPORTANT] 
 > From this point forward, this guide assumes familiarity with the TypeScript programming language.
