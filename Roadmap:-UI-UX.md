@@ -1,5 +1,3 @@
-# UI/UX Tentative Workflow/Plan
-
 ### [Figma File](https://www.figma.com/design/oNnWxKhgFiG9BiIMNK6wFB/UX-DevDogs-25-26--Community-Forum?node-id=0-1&p=f&t=AcVK9iyZWoqjyVZh-0)
 ### [FigJam File](https://www.figma.com/board/f3JL6v2oSWVkp79fjDfh3k/DevDogs-CS-Forum-FigJam?node-id=0-1&p=f&t=MQVyDXUvdcazBliR-0)
 
