@@ -7,4 +7,3 @@ There's a lot of existing resources for students, but they're spread out across 
         1. Sub-sub-feature
 2. Create Event from Email Forward
 3. Handle Recurring Events
-4. Allow Tags on Events
