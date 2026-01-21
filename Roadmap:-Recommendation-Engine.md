@@ -2,6 +2,9 @@ At time of writing, posts (and comments) on the home page of the website are ran
 
 # Roadmap
 
-1. Feature
+1. Smarter Recommendations for Signed-In Users
     1. Sub-feature
         1. Sub-sub-feature
+1. Periodical Email Digest of Relevant Posts and Events
+1. Smarter Recommendations in Search Results
+1. Smarter Recommendations on the Home Page
