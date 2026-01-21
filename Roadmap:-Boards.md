@@ -4,3 +4,4 @@ There are a lot of posts relevant to each other. For example, you might want to 
 1. Create Boards, Save Posts
 2. Attach Boards to Posts
 3. Find Boards in Search Results or Profile Pages
+4. Allow Boards to be Tagged
