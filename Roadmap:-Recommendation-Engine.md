@@ -8,7 +8,7 @@ At time of writing, posts (and comments) on the home page of the website are ran
     1.3. Uses that information to rerank the users feed and search results to be more personalized
     1.4. Last step (Optional): Upgrades to ML-based recommendations when enough data can/is collected (clicks, searches, etc)
 2. Feature Roadmap
-    2.1. Interest Onboarding (must be completed in order a-e)
+   2.1. Interest Onboarding (must be completed in order a-e)
        a. Pop-up that shows up when the user first logs in
        b. Create relevant tags/interests that the user can click
           b1. User has the option to select multiple fields of CS/CompE/related fields
