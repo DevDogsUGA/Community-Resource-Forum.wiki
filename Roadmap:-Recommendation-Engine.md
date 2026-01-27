@@ -9,18 +9,18 @@ At time of writing, posts (and comments) on the home page of the website are ran
     1.4. Last step (Optional): Upgrades to ML-based recommendations when enough data can/is collected (clicks, searches, etc)
 ## 2. Feature Roadmap
 ### 2.1. Interest Onboarding (must be completed in order a-e)
-a. Pop-up that shows up when the user first logs in
-b. Create relevant tags/interests that the user can click
-    b1. User has the option to select multiple fields of CS/CompE/related fields
-c. Create "Skip" button --> doesn't save selected interests
-    c1. Default value for interests is []
-d. Create "Continue" button --> saves selected interests
-    d1. Stores interests in user data
-e. Edit interests later (Settings/Profile)
+- **a.** Pop-up that shows up when the user first logs in
+- **b.** Create relevant tags/interests that the user can click
+  - **b1.** User has the option to select multiple fields of CS/CompE/related fields
+- **c.** Create "Skip" button --> doesn't save selected interests
+  - **c1.** Default value for interests is []
+- **d.** Create "Continue" button --> saves selected interests
+  - **d1.** Stores interests in user data
+- **e.** Edit interests later (Settings/Profile)
 ### 2.2. Implicit Interest Learning
-a. Track and log: upvote, bookmark, downvote, post view, search query + clicked result
-b. Update per-user interest profile based on tagged content they engage with
+- Track and log: upvote, bookmark, downvote, post view, search query + clicked result
+- Update per-user interest profile based on tagged content they engage with
 ### 2.3. Better Recommendations in Search Results
-a. Rerank search results using the same interest profile scoring
+- Rerank search results using the same interest profile scoring
 ### 2.4. Periodical Email Digest of Relevant Posts and Events
 ### 2.5. Optional: ML-Based Recommendations (Later)
