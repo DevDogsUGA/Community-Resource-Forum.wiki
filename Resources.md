@@ -5,9 +5,9 @@ This is a list of resources relevant to the tools, languages, libraries, and fra
 > 
 > While AI coding tools like Claude Code and ChatGPT can increase the speed at which you write code, they are an impediment to your learning. They may help you become familiar with the tools we're using for this project, but that shouldn't be the primary goal of your contributing.
 > 
-> ***You don't want to be good at just one programming language, framework, or library: you want to be good at adapting to new tools, codebases, and teams. Using AI is actively counterproductive to this goal.***
+> ***You don't want to be good at just one programming language, framework, or library: you want to be good at adapting to new tools, codebases, and teams.***
 > 
-> If you do not fully understand the code output by your AI coding tool of choice, we discourage your using it.
+> Using AI is actively counterproductive to this goal. If you do not fully understand the code output by your AI coding tool of choice, we discourage your using it.
 
 ## Development Tools
 
