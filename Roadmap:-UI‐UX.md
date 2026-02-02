@@ -1,7 +1,7 @@
-### ## Spring 2026
+### Spring 2026
 
 ## Goals
-1. Start user testing on completed features, iterating front-end designs if needed.
+1. 1. Start user testing on completed features, iterating front-end designs if needed.
 1.1 Create a schedule of which features to test first based on importance and completeness
 1.2 Write up user testing document with specific completion tasks and timed tasks. 
 1.3 Gather participants (stakeholders) to conduct user interviews, ideally testing one feature per week.
