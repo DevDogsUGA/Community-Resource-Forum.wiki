@@ -43,46 +43,6 @@ Node.js comes with a built-in package manager called npm. However, we recommend 
 # Drizzle and other dependencies
 Once you've installed pnpm, you can install Drizzle and all other dependencies for our project from the command line (terminal). To do this, change directories into the root directory of the project repository (the name of the folder should be Community-Resource-Forum) and run `pnpm install`. This will install the project's dependencies, including Drizzle.
 
-# Google OAuth
-In order to sign in to the community resource forum website on your own computer for testing, you will need to set up a Google OAuth client. A guide on how to do this can be found [here](https://support.google.com/cloud/answer/15549257). When asked for an authorized redirect URI, put `http://localhost:3000/api/auth/callback/google`. Once you've created your OAuth client, save the client ID and secret, as you will need them in the next step.
-
-
-Step 1: Create a project. This can just be called DevDogs, however the name does not matter.
-
-<img width="1276" height="760" alt="Screenshot 2025-09-22 at 3 52 36 PM" src="https://github.com/user-attachments/assets/1489b6e3-e94a-4d14-8959-43a247fb9cf6" />
-
-Step 2: Use the search bar to navigate to Google Auth Platform
-
-<img width="651" height="610" alt="image" src="https://github.com/user-attachments/assets/f99f4848-9cf0-4455-a08b-04e6758335ab" />
-
-Step 3: Navigate to Clients and click get started
-
-
-<img width="1291" height="639" alt="Screenshot 2025-09-22 at 4 04 33 PM" src="https://github.com/user-attachments/assets/9bd6075f-3efc-430d-aed2-e42b89ac6134" />
-
-Step 4: Insert DevDogs as AppName and put your personal email into user support email and contact email. Select External Audience and create!
-
-
-
-Step 5: Create a Client
-
-<img width="1274" height="363" alt="Screenshot 2025-09-22 at 4 10 55 PM" src="https://github.com/user-attachments/assets/00636f71-4fa2-4056-b3c2-1c580f284d66" />
-
-Step 6: Select Web Application, Insert Name as DevDogs (doesn't matter), and put `http://localhost:3000/api/auth/callback/google` into the redirect url. 
-
-<img width="372" height="598" alt="image" src="https://github.com/user-attachments/assets/f131487b-649a-49d0-a643-f840086d55be" />
-
-
-Step 7: 
-
-Create and save your Client Id and Client Secret. This information will be useful to fill out the .env file later! 
-
-
-
-# Set up .env file
-In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file and rename the copied file .env, and then add values to the variables in this .env file. For `AUTH_GOOGLE_ID`, put your Google OAuth client ID. For `AUTH_GOOGLE_SECRET`, put your Google OAuth client's secret. For `MYSQL_PASSWORD` you can keep it as "password". This will just be on your local machine. For `MYSQL_DATABASE` keep it as "devdogs". Finally for port `MYSQL_PORT=""` you can put whatever free port you have available (eg. 3006). 
-
-
 # Install Docker
 
 Docker makes it easy to run services (like MySQL) in a containerized environment. 
@@ -123,20 +83,26 @@ If it's not checked, click it and hit "Apply":
 
 Now `docker` commands work from Windows using the new WSL 2 engine and you can run Docker.
 
+# Set up .env file
+In order to run the project on your computer, you will need to specify some environment variables in a .env file. To do this, first create a copy of the .env.example file and rename the copied file .env, and then add values to the variables in this .env file. 
 
+Some issues (like ports already being in use) can be fixed by making adjustments to the configuration in this file. This configuration is specific to your machine: make sure they don't end up in a pull request!
+
+## Set Up OAuth
+
+For `AUTH_CLIENT_ID` and `AUTH_CLIENT_SECRET`, you can get these from the DevDogs website. Go to <devdogsuga.org> and sign in.
+
+Then, navigate to the settings by clicking on your profile avatar, and copy the client ID and client secret from the API keys page. (You may need to generate a new client secret; they're only visible once!)
+
+<img width="1464" height="763" alt="image" src="https://github.com/user-attachments/assets/32e07512-e480-4c26-8ecc-4eee66f3909e" />
 
 # That's it!
-Now that you've followed these steps, you have all of the set up to run the project locally. Check the Run section below.
-
-
-## Run
-
-Visit [Booting the Project on Local](https://github.com/DevDogs-UGA/Community-Resource-Forum/wiki/Booting-the-Project-on-Local)
-
+Now that you've followed these steps, you have all of the set up to run the project locally. Get started by executing `pnpm run dev` from the project directory in your terminal!
 
 ## Notes and troubleshooting
 
-- If port 3306 is already in use on your machine, change the host port mapping (for example `-p 3307:3306`) and update `DATABASE_URL` in your `.env` accordingly.
+- If port 3306 is already in use on your machine, change the port on which MySQL runs by updating `MYSQL_PORT` in your `.env` accordingly.
+
 - On Windows, if you use Command Prompt instead of PowerShell/WSL, the line-continuation backslashes (\) won't work—either run the commands in PowerShell/WSL or paste the full docker run command on one line.
 - If you want the container to persist data across restarts, add a volume mount: `-v devdog-mysql-data:/var/lib/mysql` to the `docker run` command.
 
