@@ -69,6 +69,14 @@ This is a list of resources relevant to the tools, languages, libraries, and fra
 - A tutorial for MySQL: <https://www.freecodecamp.org/news/learn-mysql-beginners-course/> (we aren't writing pure SQL though!)
 - The drizzle documentation: <https://orm.drizzle.team/docs/overview>
 
+### UI/UX - Figma
+- Quick Guide: https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025 
+- In depth course to learn/practice Figma: https://help.figma.com/hc/en-us/articles/30848209492887-Course-overview-Figma-Design-for-beginners-2025 
+
+### UI/UX - User Testing
+- User Testing 101: https://www.nngroup.com/articles/usability-testing-101/
+
+
 ### Other References
 - RadixUI: <https://www.radix-ui.com/primitives/docs/overview/introduction>
 - React Icons: <https://react-icons.github.io/react-icons/> (we're using the Phosphor icons set)
