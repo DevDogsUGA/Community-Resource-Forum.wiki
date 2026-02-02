@@ -2,16 +2,17 @@
 ## Goals
 1. Start user testing on completed features, iterating front-end designs if needed.
 * 1.1 Create a schedule of which features to test first based on importance and completeness
-* 1.2 Write up user testing document with specific completion tasks and timed tasks. 
-* 1.3 Gather participants (stakeholders) to conduct user interviews, ideally testing one feature per week.
+* 1.2 Write up a user testing document with specific completion tasks and timed tasks. 
+* 1.3 Gather 5 participants (stakeholders) to conduct user interviews, ideally testing one feature per week.
 * 1.4 Analyze testing data to identify pain points and produce modified Figma Designs for front end team to implement.
 * 1.5 If time permits, repeat for iterated versions to ensure improvement
 
 2. Collaborate with current feature teams to generate wireframes and design guides on Figma. 
 * 2.1 Meet with Focus Leads to understand aspects of features (input, output, technical constraints).
-* 2.2 Organize Information and conduct low-fidelity wireframes on paper. Discuss with team
-* 2.3 Translate low-fidelity wireframes to high-fidelity Figma prototype, complete with components, autolayout, and appropriate styling. 
-* 2.4 [OPTIONAL] Share Figma Tailwind code with the development team, or simply show them the files for them to recreate.
+* 2.2 Conduct Preliminary Tests using card sorting to see how users organize information and features.
+* 2.3 Organize Information based on user tests and conduct low-fidelity wireframes on paper. Discuss with team
+* 2.4 Translate low-fidelity wireframes to high-fidelity Figma prototype, complete with components, autolayout, and appropriate styling. 
+* 2.5 [OPTIONAL] Share Figma Tailwind code with the development team, or simply show them the files for them to recreate.
 
 
 
