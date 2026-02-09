@@ -25,8 +25,28 @@ Use this outline to track our progress. Sub-features are nested to indicate scop
     * Create Basic Webhook API Route (`POST /api/webhooks/email`)
     * Define Email Payload Validation Schema
 
-### 3. Handle Recurring Events
-* **3.1. Database Schema**
+### 4. Handle Recurring Events
+* **4.1. Database Schema**
     * Add `recurrence_rule` column to Events table
-* **3.2. Logic**
+* **4.2. Logic**
     * Parse natural language ("every Friday") into recurrence rules
+
+### 5. Image Ingestion & OCR (The Eyes)
+* **5.1. Infrastructure**
+    * Set up AWS S3 for Image Storage (Issue: S3 Client & Upload)
+* **5.2. OCR Implementation (Tesseract.js)**
+    * Create OCR Helper Function (Issue: Implement Tesseract OCR)
+    * **Decision:** We are using Tesseract.js (Local/Serverless) over Google Cloud Vision to keep costs zero.
+
+### 6. AI Event Parsing (The Brain - DeepSeek R1)
+* **6.1. AI Integration**
+    * Set up DeepSeek API Client (Issue: DeepSeek Setup)
+    * Create Prompt Engineering Template (Issue: Define Event Parsing Prompt)
+* **6.2. Parsing Logic**
+    * Implement `parseEventFromText` service (Connects OCR output to DeepSeek)
+    * Map AI JSON response to Database Schema
+
+### 7. User Interface Integration
+* **7.1. Create Event Page**
+    * Add "Upload Flyer" button to UI
+    * Auto-fill form fields with data returned from AI
