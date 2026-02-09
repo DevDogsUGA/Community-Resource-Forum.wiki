@@ -34,9 +34,9 @@ Use this outline to track our progress. Sub-features are nested to indicate scop
 ### 5. Image Ingestion & OCR (The Eyes)
 * **5.1. Infrastructure**
     * Set up AWS S3 for Image Storage (Issue: S3 Client & Upload)
-* **5.2. OCR Implementation (Tesseract.js)**
-    * Create OCR Helper Function (Issue: Implement Tesseract OCR)
-    * **Decision:** We are using Tesseract.js (Local/Serverless) over Google Cloud Vision to keep costs zero.
+* **5.2. OCR Implementation (Scribe.js)**
+    * Create OCR Helper Function (Issue: Implement Scribe OCR)
+    * **Decision:** We are using Scribe.js (Local/Serverless) over Google Cloud Vision to keep costs zero.
 
 ### 6. AI Event Parsing (The Brain - DeepSeek R1)
 * **6.1. AI Integration**
